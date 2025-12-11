@@ -15,6 +15,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.39.1",
+    "@lhci/cli": "^0.15.1",
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.0",
     "@types/react": "^19.2.5",
@@ -31,14 +32,14 @@
     "vite": "^7.2.4",
     "vitest": "^4.0.15"
   },
-  "bundlesize":[
+  "bundlesize": [
     {
-      "path":"./dist/assets/index-*.js",
-      "maxSize":"500 kB"
+      "path": "./dist/assets/index-*.js",
+      "maxSize": "500 kB"
     },
     {
-      "path":"./dist/assets/vendor-*.js",
-      "maxSize":"300 kB"
+      "path": "./dist/assets/vendor-*.js",
+      "maxSize": "300 kB"
     }
   ]
 }
